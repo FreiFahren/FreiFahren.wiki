@@ -23,7 +23,7 @@ With the line identified, the algorithm narrows its search space to only valid t
 	- If needed, Examine text with the word preceding the keyword: `find_station("U8 to Gesundbrunnen", u8_stations)
 	- If needed, expand search to all possible stations: `find_station("to Gesundbrunnen", all_stations)`
 
-## 3. Station Detection
+### 3. Station Detection
 The station identification represents the algorithm's most sophisticated component, combining:
 1. Named Entity Recognition (NER)
 	- We have trained our own NER model on Data from the telegram group
@@ -44,7 +44,7 @@ ner_results = NER_model(input_text) -> ["Alex"]
 fuzzy_match("Alex", stations_with_synonyms) -> "Alexanderplatz"
 ```
 
-## Post-Processing and Validation
+### Post-Processing and Validation
 The initial output undergoes additional validation to ensure operational accuracy:
 ```
 Initial Report {
